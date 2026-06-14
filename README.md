@@ -84,11 +84,6 @@ python -m notebook
 ### 4. Open and run
 Open `notebooks/exploration.ipynb` and run all cells.
 
-## Author
 
-**Radhi** — M1 Information Systems Security (SSI), USTHB  
-Cybersecurity + Artificial Intelligence
 
----
 
-*This project was developed as part of a personal initiative to bridge cybersecurity expertise with machine learning, in preparation for a Master's in AI.*
