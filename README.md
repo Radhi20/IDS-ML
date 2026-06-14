@@ -1,10 +1,10 @@
 # Network Intrusion Detection System using Machine Learning
 
-A machine learning-based Network Intrusion Detection System (IDS) that automatically classifies network traffic as normal or malicious using the KDD Cup 1999 dataset.
+A machine learning-based Network Intrusion Detection System (IDS) that automatically classifies network traffic as normal or malicious using the KDD Cup 1999 dataset 
 
 ## Overview
 
-This project bridges **cybersecurity** and **artificial intelligence** by training a Random Forest classifier to detect four categories of network attacks in real-time traffic data.
+This project bridges **cybersecurity** and **artificial intelligence** by training a Random Forest classifier to detect four categories of network attacks in real-time traffic data filtering their categories.
 
 ## Attack Categories Detected
 
